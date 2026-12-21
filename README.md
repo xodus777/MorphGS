@@ -94,6 +94,9 @@ Outputs are written to `output/<experiment>/`. `demo/<experiment>.yaml` is a
 shorthand for `configs/demo/<experiment>.yaml`; the experiment name is inferred
 from the config filename.
 
+For the evaluation pairs, data sources, and preprocessing details used in our paper, see [Evaluation data](EVALUATION.md).
+
+
 ## Running On A New Video
 
 Set the dataset root if you are not using the bundled `demo/` directory:
